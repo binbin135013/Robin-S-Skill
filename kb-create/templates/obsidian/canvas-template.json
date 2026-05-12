@@ -1,0 +1,138 @@
+{
+  "_comment": "Obsidian Canvas 模板文件",
+  "_usage": "将此文件复制为 .canvas 扩展名即可在 Obsidian 中打开。Canvas 使用 JSON 格式描述节点和连线。",
+  "_doc": "https://help.obsidian.md/Plugins/Canvas",
+
+  "nodes": [
+    {
+      "_comment": "中心主题节点 - 知识地图的核心概念",
+      "id": "center-topic",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 300,
+      "height": 150,
+      "color": "1",
+      "text": "# {central_topic}\n\n> 核心概念的简要描述"
+    },
+    {
+      "_comment": "相关概念节点 1 - 左上方",
+      "id": "concept-1",
+      "type": "text",
+      "x": -450,
+      "y": -250,
+      "width": 250,
+      "height": 120,
+      "color": "2",
+      "text": "## {concept_1_title}\n\n- 要点 A\n- 要点 B\n- 要点 C"
+    },
+    {
+      "_comment": "相关概念节点 2 - 右上方",
+      "id": "concept-2",
+      "type": "text",
+      "x": 450,
+      "y": -250,
+      "width": 250,
+      "height": 120,
+      "color": "2",
+      "text": "## {concept_2_title}\n\n- 要点 A\n- 要点 B\n- 要点 C"
+    },
+    {
+      "_comment": "相关概念节点 3 - 左下方",
+      "id": "concept-3",
+      "type": "text",
+      "x": -450,
+      "y": 250,
+      "width": 250,
+      "height": 120,
+      "color": "3",
+      "text": "## {concept_3_title}\n\n- 要点 A\n- 要点 B\n- 要点 C"
+    },
+    {
+      "_comment": "相关概念节点 4 - 右下方",
+      "id": "concept-4",
+      "type": "text",
+      "x": 450,
+      "y": 250,
+      "width": 250,
+      "height": 120,
+      "color": "3",
+      "text": "## {concept_4_title}\n\n- 要点 A\n- 要点 B\n- 要点 C"
+    },
+    {
+      "_comment": "图例节点 - 放在右下角说明颜色含义",
+      "id": "legend",
+      "type": "text",
+      "x": 850,
+      "y": 400,
+      "width": 250,
+      "height": 180,
+      "color": "6",
+      "text": "## 图例\n\n🟣 **中心主题**\n🟢 **核心概念**\n🟡 **延伸概念**\n\n---\n\n**连线说明**：\n→ 隶属关系\n⇔ 相互关联"
+    },
+    {
+      "_comment": "备注节点 - 用于记录待整理的想法",
+      "id": "notes",
+      "type": "text",
+      "x": -450,
+      "y": 500,
+      "width": 300,
+      "height": 100,
+      "color": "4",
+      "text": "## 📝 待整理\n\n- 想法 1\n- 想法 2\n- 待补充..."
+    }
+  ],
+
+  "edges": [
+    {
+      "_comment": "中心到概念1的连线（从概念1的右侧到中心的左侧）",
+      "id": "edge-1",
+      "fromNode": "concept-1",
+      "fromSide": "right",
+      "toNode": "center-topic",
+      "toSide": "left",
+      "color": "2",
+      "label": "包含"
+    },
+    {
+      "_comment": "中心到概念2的连线",
+      "id": "edge-2",
+      "fromNode": "concept-2",
+      "fromSide": "left",
+      "toNode": "center-topic",
+      "toSide": "right",
+      "color": "2",
+      "label": "包含"
+    },
+    {
+      "_comment": "中心到概念3的连线",
+      "id": "edge-3",
+      "fromNode": "concept-3",
+      "fromSide": "right",
+      "toNode": "center-topic",
+      "toSide": "left",
+      "color": "3",
+      "label": "关联"
+    },
+    {
+      "_comment": "中心到概念4的连线",
+      "id": "edge-4",
+      "fromNode": "concept-4",
+      "fromSide": "left",
+      "toNode": "center-topic",
+      "toSide": "right",
+      "color": "3",
+      "label": "关联"
+    },
+    {
+      "_comment": "概念1到概念2的交叉连线",
+      "id": "edge-5",
+      "fromNode": "concept-1",
+      "fromSide": "bottom",
+      "toNode": "concept-2",
+      "toSide": "bottom",
+      "color": "5",
+      "label": "对比"
+    }
+  ]
+}
